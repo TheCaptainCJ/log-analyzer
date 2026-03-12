@@ -1,0 +1,16 @@
+[
+    {
+        "eventTime": "2024-01-01T12:00:00Z",
+        "eventName": "ConsoleLogin",
+        "userIdentity": {"userName": "alice"},
+        "sourceIPAddress": "10.0.0.1",
+        "responseElements": {"ConsoleLogin": "Failed"}
+    },
+    {
+        "eventTime": "2024-01-01T12:05:00Z",
+        "eventName": "AddUserToGroup",
+        "userIdentity": {"userName": "bob"},
+        "sourceIPAddress": "10.0.0.2",
+        "responseElements": {}
+    }
+]
